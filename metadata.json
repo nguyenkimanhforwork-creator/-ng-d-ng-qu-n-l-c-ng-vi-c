@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Minimalist Task Manager",
+  "description": "A modern, minimalist task management app inspired by Notion and Todoist, featuring progress tracking and smooth animations.",
+  "requestFramePermissions": []
+}
